@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>意见反馈｜校园循环站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">循</span>
+        <span>
+          <span class="brand-title">校园循环站</span>
+          <span class="brand-sub">旧物新生 · 校园二手交易与赠送平台</span>
+        </span>
+      </a>
+      <nav class="top-nav">
+        <a href="index.html">首页</a>
+        <a href="about.html">平台介绍</a>
+        <a href="market.html">闲置集市</a>
+        <a href="guide.html">交易指南</a>
+        <a href="stories.html">物品故事</a>
+        <a href="feedback.html" class="active">意见反馈</a>
+      </nav>
+      <span class="student-pill">张莹莹 ｜ 24100311028</span>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>意见反馈</h1>
+      <p>提交问题反馈、交易建议或防诈骗线索，查看常见问题、服务站地址与值班时间。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container feedback-grid">
+
+      <div class="form-panel">
+        <h3>反馈表单</h3>
+        <form id="feedbackForm" novalidate>
+          <div class="form-group">
+            <label for="nickname">昵称 *</label>
+            <input type="text" id="nickname" placeholder="请输入昵称（不必填写真实姓名）">
+          </div>
+
+          <div class="form-group">
+            <label for="type">问题类型 *</label>
+            <select id="type">
+              <option value="">请选择问题类型</option>
+              <option value="商品咨询">商品咨询</option>
+              <option value="交易纠纷">交易纠纷</option>
+              <option value="防诈骗举报">防诈骗举报</option>
+              <option value="服务站建议">服务站建议</option>
+              <option value="故事投稿">物品故事/节省账单投稿</option>
+              <option value="其他">其他</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="detail">详细描述 *</label>
+            <textarea id="detail" placeholder="请描述具体情况：商品、校区、面交时间、遇到的问题等"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="contact">联系方式 *</label>
+            <input type="text" id="contact" placeholder="手机号 / 微信号 / 校内邮箱">
+          </div>
+
+          <button type="submit" class="btn btn-primary">提交反馈</button>
+          <p class="form-msg" id="formMsg">带 * 为必填项，提交后由服务站值班同学跟进。</p>
+        </form>
+      </div>
+
+      <div class="side-panel">
+        <h3>服务站地址与值班时间</h3>
+        <img src="images/7.jpg" alt="服务站同学值班交流" style="width:100%;height:190px;object-fit:cover;border-radius:14px;margin-bottom:14px;">
+        <ul class="service-hours">
+          <li><strong>东区服务站：</strong>图书馆一楼大厅右侧 ｜ 周一至周五 12:00—20:00</li>
+          <li><strong>西区自提点：</strong>学生活动中心一楼门口 ｜ 每日 10:00—19:00</li>
+          <li><strong>北区服务站：</strong>宿舍生活区服务驿站 ｜ 周一至周日 11:00—20:30</li>
+          <li><strong>南区循环角：</strong>食堂旁公共区域 ｜ 周一至周五 11:00—18:00</li>
+        </ul>
+
+        <div class="safety-bar" style="padding:14px;font-size:13.5px;">
+          <span><strong>紧急提示：</strong>如遇诈骗、威胁或人身安全风险，请第一时间联系学校保卫处或报警。</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>常见问题（5条）</h2>
+          <p>点击问题展开查看答案</p>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q">1. 发布闲置要收费吗？ <span>+</span></button>
+          <div class="faq-a">免费。平台仅面向本校学生，发布零门槛，不支持校外商家批量刷屏。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">2. 可以赠送或以物换物吗？ <span>+</span></button>
+          <div class="faq-a">可以。发布时在价格或描述中注明“赠送”或“交换意向”即可。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">3. 面交地点怎么选更安全？ <span>+</span></button>
+          <div class="faq-a">优先选图书馆服务站、活动中心自提点、食堂旁循环角等白天人多、带监控的校内公共区域。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">4. 买到问题商品怎么办？ <span>+</span></button>
+          <div class="faq-a">保留聊天与商品照片，在本页提交“交易纠纷”反馈，服务站可协助调解。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">5. 对方要求提前转账怎么办？ <span>+</span></button>
+          <div class="faq-a">立即停止交易，选择“防诈骗举报”提交线索，切勿支付定金或扫陌生二维码。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>校园循环站</h4>
+          <p style="font-size:14px;">你的反馈会让校园交易更安全、更顺畅。</p>
+        </div>
+        <div>
+          <h4>栏目导航</h4>
+          <a href="index.html">首页</a>
+          <a href="about.html">平台介绍</a>
+          <a href="market.html">闲置集市</a>
+          <a href="guide.html">交易指南</a>
+          <a href="stories.html">物品故事</a>
+          <a href="feedback.html">意见反馈</a>
+        </div>
+        <div>
+          <h4>作业信息</h4>
+          <p style="font-size:14px;">姓名：张莹莹</p>
+          <p style="font-size:14px;">学号：24100311028</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 校园循环站</span>
+        <span>张莹莹 ｜ 24100311028</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/img-fallback.js"></script>
+  <script>
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.parentElement.classList.toggle('open');
+      });
+    });
+
+    const form = document.getElementById('feedbackForm');
+    const msg = document.getElementById('formMsg');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const nickname = document.getElementById('nickname').value.trim();
+      const type = document.getElementById('type').value;
+      const detail = document.getElementById('detail').value.trim();
+      const contact = document.getElementById('contact').value.trim();
+
+      if (!nickname) {
+        msg.textContent = '请填写昵称！';
+        msg.className = 'form-msg err';
+        return;
+      }
+      if (!type) {
+        msg.textContent = '请选择问题类型！';
+        msg.className = 'form-msg err';
+        return;
+      }
+      if (detail.length < 5) {
+        msg.textContent = '详细描述至少填写5个字。';
+        msg.className = 'form-msg err';
+        return;
+      }
+      if (!contact) {
+        msg.textContent = '请填写联系方式，方便服务站回复。';
+        msg.className = 'form-msg err';
+        return;
+      }
+
+      msg.textContent = '反馈提交成功！服务站值班同学会尽快跟进。（示例表单，未连接后台）';
+      msg.className = 'form-msg ok';
+      form.reset();
+    });
+  </script>
+</body>
+</html>

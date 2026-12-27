@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>闲置集市｜校园循环站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">循</span>
+        <span>
+          <span class="brand-title">校园循环站</span>
+          <span class="brand-sub">旧物新生 · 校园二手交易与赠送平台</span>
+        </span>
+      </a>
+      <nav class="top-nav">
+        <a href="index.html">首页</a>
+        <a href="about.html">平台介绍</a>
+        <a href="market.html" class="active">闲置集市</a>
+        <a href="guide.html">交易指南</a>
+        <a href="stories.html">物品故事</a>
+        <a href="feedback.html">意见反馈</a>
+      </nav>
+      <span class="student-pill">张莹莹 ｜ 24100311028</span>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>闲置集市</h1>
+      <p>按教材、数码配件、宿舍电器、运动器材四类陈列，共8件闲置，均标明成色、价格/交换意向、校区与联系方式提示。</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container market-layout">
+
+      <!-- 左侧分类栏 -->
+      <aside class="side-filter">
+        <h3>按品类筛选</h3>
+        <button class="filter-btn active" data-cat="all">全部闲置（8）</button>
+        <button class="filter-btn" data-cat="book">教材书籍</button>
+        <button class="filter-btn" data-cat="digital">数码配件</button>
+        <button class="filter-btn" data-cat="dorm">宿舍电器</button>
+        <button class="filter-btn" data-cat="sport">运动器材</button>
+
+        <div class="safety-bar" style="margin-top:16px;padding:12px;font-size:13px;">
+          <span>⚠ 所有面交请约在校内公共区域，当面验货。</span>
+        </div>
+      </aside>
+
+      <!-- 右侧商品 -->
+      <div class="grid-3" id="marketGrid">
+
+        <article class="item-card" data-cat="book">
+          <div class="item-media">
+            <img src="images/4.jpg" alt="大学教材套装">
+            <span class="item-badge">教材书籍</span>
+            <span class="item-condition">九新</span>
+          </div>
+          <div class="item-body">
+            <h3>大学教材套装（6本）</h3>
+            <p class="item-desc">高等数学、大学英语、线性代数等，页面完整，少量笔记。</p>
+            <span class="item-swap">交换意向：可换考研资料/其他专业教材</span>
+            <div class="item-footer">
+              <span class="price">¥28 <small>/套</small></span>
+              <span class="campus-tag">东校区</span>
+            </div>
+            <p class="contact-note">联系方式提示：站内留言，图书馆一楼服务站面交</p>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="digital">
+          <div class="item-media">
+            <img src="images/10.jpg" alt="白色无线蓝牙耳机">
+            <span class="item-badge">数码配件</span>
+            <span class="item-condition">九五新</span>
+          </div>
+          <div class="item-body">
+            <h3>白色无线蓝牙耳机</h3>
+            <p class="item-desc">带充电仓，连接稳定，续航正常，可当面试听。</p>
+            <span class="item-swap">交换意向：可换机械键盘/充电宝</span>
+            <div class="item-footer">
+              <span class="price">¥99 <small>/副</small></span>
+              <span class="campus-tag">东校区</span>
+            </div>
+            <p class="contact-note">联系方式提示：平台留言，图书馆服务站验货</p>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="dorm">
+          <div class="item-media">
+            <img src="images/3.jpg" alt="白色桌面小风扇">
+            <span class="item-badge">宿舍电器</span>
+            <span class="item-condition">九成新</span>
+          </div>
+          <div class="item-body">
+            <h3>USB静音桌面小风扇</h3>
+            <p class="item-desc">三档风力，底座稳固，USB供电，宿舍书桌适用。</p>
+            <span class="item-swap">交换意向：可换护眼台灯</span>
+            <div class="item-footer">
+              <span class="price">¥25 <small>/台</small></span>
+              <span class="campus-tag">西校区</span>
+            </div>
+            <p class="contact-note">联系方式提示：站内留言，活动中心自提点面交</p>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="sport">
+          <div class="item-media">
+            <img src="images/6.jpg" alt="羽毛球拍篮球瑜伽垫">
+            <span class="item-badge">运动器材</span>
+            <span class="item-condition">八成新</span>
+          </div>
+          <div class="item-body">
+            <h3>羽毛球拍+篮球组合</h3>
+            <p class="item-desc">球拍无断线，篮球有正常使用痕迹，可现场试拍。</p>
+            <span class="item-swap">交换意向：可换瑜伽垫/教材</span>
+            <div class="item-footer">
+              <span class="price">¥45 <small>/套</small></span>
+              <span class="campus-tag">西校区</span>
+            </div>
+            <p class="contact-note">联系方式提示：操场旁自提点留言面交</p>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="sport">
+          <div class="item-media">
+            <img src="images/8.jpg" alt="绿色瑜伽垫与毛巾">
+            <span class="item-badge">运动器材</span>
+            <span class="item-condition">九八新</span>
+          </div>
+          <div class="item-body">
+            <h3>加厚防滑瑜伽垫+毛巾</h3>
+            <p class="item-desc">已清洁消毒，无明显磨损，适合宿舍或操场锻炼。</p>
+            <span class="item-swap">交换意向：可换教材/收纳箱</span>
+            <div class="item-footer">
+              <span class="price">¥35 <small>/套</small></span>
+              <span class="campus-tag">西校区</span>
+            </div>
+            <p class="contact-note">联系方式提示：女生宿舍楼下服务站自提</p>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="dorm">
+          <div class="item-media">
+            <img src="images/9.jpg" alt="透明带扣收纳箱">
+            <span class="item-badge">宿舍电器</span>
+            <span class="item-condition">九成新</span>
+          </div>
+          <div class="item-body">
+            <h3>透明带扣宿舍收纳箱</h3>
+            <p class="item-desc">绿色卡扣，容量大，透明可视，可叠放衣物和杂物。</p>
+            <span class="item-swap">交换意向：可换小风扇/台灯</span>
+            <div class="item-footer">
+              <span class="price">¥18 <small>/个</small></span>
+              <span class="campus-tag">北校区</span>
+            </div>
+            <p class="contact-note">联系方式提示：北区生活服务站面交</p>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="digital">
+          <div class="item-media">
+            <img src="images/5.jpg" alt="护眼台灯充电宝组合">
+            <span class="item-badge">数码配件</span>
+            <span class="item-condition">九成新</span>
+          </div>
+          <div class="item-body">
+            <h3>护眼台灯+充电宝组合</h3>
+            <p class="item-desc">台灯亮度可调，充电宝容量足，可现场测试通电。</p>
+            <span class="item-swap">交换意向：可换蓝牙耳机</span>
+            <div class="item-footer">
+              <span class="price">¥45 <small>/套</small></span>
+              <span class="campus-tag">南校区</span>
+            </div>
+            <p class="contact-note">联系方式提示：食堂旁循环角面交</p>
+          </div>
+        </article>
+
+        <article class="item-card" data-cat="book">
+          <div class="item-media">
+            <img src="images/2.jpg" alt="窗边书桌循环组合">
+            <span class="item-badge">教材书籍</span>
+            <span class="item-condition">九成新</span>
+          </div>
+          <div class="item-body">
+            <h3>考研书桌循环组合（书+小台灯）</h3>
+            <p class="item-desc">适合图书馆或宿舍自习，含笔记资料与小台灯。</p>
+            <span class="item-swap">交换意向：可换数码配件</span>
+            <div class="item-footer">
+              <span class="price">¥40 <small>/套</small></span>
+              <span class="campus-tag">东校区</span>
+            </div>
+            <p class="contact-note">联系方式提示：图书馆一楼服务站留言面交</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>校园循环站</h4>
+          <p style="font-size:14px;">同校面交、当面验货，闲置流转更安心。</p>
+        </div>
+        <div>
+          <h4>栏目导航</h4>
+          <a href="index.html">首页</a>
+          <a href="about.html">平台介绍</a>
+          <a href="market.html">闲置集市</a>
+          <a href="guide.html">交易指南</a>
+          <a href="stories.html">物品故事</a>
+          <a href="feedback.html">意见反馈</a>
+        </div>
+        <div>
+          <h4>作业信息</h4>
+          <p style="font-size:14px;">姓名：张莹莹</p>
+          <p style="font-size:14px;">学号：24100311028</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 校园循环站</span>
+        <span>张莹莹 ｜ 24100311028</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/img-fallback.js"></script>
+  <script>
+    const btns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#marketGrid .item-card');
+
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        btns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        cards.forEach(card => {
+          const show = cat === 'all' || card.dataset.cat === cat;
+          card.style.display = show ? 'flex' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
